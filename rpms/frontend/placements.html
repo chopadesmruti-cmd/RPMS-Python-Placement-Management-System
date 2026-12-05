@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placements | RPMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="applications-page">
+
+    <div class="sidebar">
+        <h2>RPMS</h2>
+        <p>Placement Portal</p>
+
+        <a href="index.html">Dashboard</a>
+        <a href="candidates.html">Candidates</a>
+        <a href="companies.html">Companies</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="applications.html">Applications</a>
+        <a href="interviews.html">Interviews</a>
+        <a href="offers.html">Offers</a>
+        <a href="placements.html" class="active">Placements</a>
+        <a href="reports.html">Reports</a>
+    </div>
+
+    <div class="main-content">
+
+        <h1>Placement Management</h1>
+        <p>View and manage selected candidates and their placement details.</p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Candidate</th>
+                        <th>Company</th>
+                        <th>Job Title</th>
+                        <th>Package (LPA)</th>
+                        <th>Offer Date</th>
+                        <th>Joining Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="placementsTableBody">
+                    <tr>
+                        <td colspan="8">Loading placements...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="placements.js"></script>
+
+</body>
+</html>

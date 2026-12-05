@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interviews | RPMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="applications-page">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>RPMS</h2>
+        <p>Placement Portal</p>
+
+        <a href="index.html">Dashboard</a>
+        <a href="candidates.html">Candidates</a>
+        <a href="companies.html">Companies</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="applications.html">Applications</a>
+        <a href="interviews.html" class="active">Interviews</a>
+        <a href="offers.html">Offers</a>
+        <a href="placements.html">Placements</a>
+        <a href="reports.html">Reports</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <h1>Interview Management</h1>
+        <p>Schedule and manage candidate interviews.</p>
+
+        <!-- Interview Summary -->
+        <div class="summary-cards">
+
+            <div class="summary-card">
+                <h3>Total Interviews</h3>
+                <h2 id="totalInterviews">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>Scheduled</h3>
+                <h2 id="scheduledInterviews">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>Completed</h3>
+                <h2 id="completedInterviews">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>Cancelled</h3>
+                <h2 id="cancelledInterviews">0</h2>
+            </div>
+
+        </div>
+
+        <!-- Schedule Interview Form -->
+        <div class="form-container">
+
+            <h2>Schedule New Interview</h2>
+
+            <form id="interviewForm">
+
+                <div class="form-group">
+                    <label for="application_id">Select Application</label>
+                    <select id="application_id" name="application_id" required>
+                        <option value="">Select Application</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="round_number">Round Number</label>
+                    <input type="number" id="round_number"
+                           name="round_number" min="1" value="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="round_type">Interview Round Type</label>
+                    <select id="round_type" name="round_type" required>
+                        <option value="">Select Round Type</option>
+                        <option value="TECHNICAL">Technical</option>
+                        <option value="HR">HR</option>
+                        <option value="APTITUDE">Aptitude</option>
+                        <option value="MANAGERIAL">Managerial</option>
+                        <option value="FINAL">Final Round</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="scheduled_date">Interview Date</label>
+                    <input type="date" id="scheduled_date"
+                           name="scheduled_date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="scheduled_time">Interview Time</label>
+                    <input type="time" id="scheduled_time"
+                           name="scheduled_time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mode">Interview Mode</label>
+                    <select id="mode" name="mode" required>
+                        <option value="">Select Mode</option>
+                        <option value="ONLINE">Online</option>
+                        <option value="OFFLINE">Offline</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="interviewer_name">Interviewer Name</label>
+                    <input type="text" id="interviewer_name"
+                           name="interviewer_name"
+                           placeholder="Enter interviewer name">
+                </div>
+
+                <div class="form-group">
+                    <label for="meeting_or_location">
+                        Meeting Link / Location
+                    </label>
+                    <input type="text" id="meeting_or_location"
+                           name="meeting_or_location"
+                           placeholder="Enter meeting link or location">
+                </div>
+
+                <button type="submit">Schedule Interview</button>
+                <button type="reset">Reset</button>
+
+            </form>
+
+            <p id="interviewMessage"></p>
+
+        </div>
+
+        <!-- Interview List -->
+        <h2>Scheduled Interviews</h2>
+
+        <div class="search-container">
+            <input type="text" id="interviewSearch"
+                   placeholder="Search candidate, company or job...">
+        </div>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Application Code</th>
+                        <th>Candidate</th>
+                        <th>Company</th>
+                        <th>Job Title</th>
+                        <th>Round</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Mode</th>
+                        <th>Interviewer</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="interviewsTableBody">
+                    <tr>
+                        <td colspan="11">Loading interviews...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="interviews.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | RPMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="applications-page">
+
+<div class="sidebar">
+    <h2>RPMS</h2>
+    <p>Placement Portal</p>
+
+    <a href="index.html">Dashboard</a>
+    <a href="candidates.html">Candidates</a>
+    <a href="companies.html">Companies</a>
+    <a href="jobs.html">Jobs</a>
+    <a href="applications.html">Applications</a>
+    <a href="interviews.html">Interviews</a>
+    <a href="offers.html">Offers</a>
+    <a href="placements.html">Placements</a>
+    <a href="reports.html" class="active">Reports</a>
+</div>
+
+<div class="main-content">
+
+    <div class="page-header">
+        <h1>Reports</h1>
+        <p>Recruitment and Placement Management Reports</p>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="summary-cards">
+
+        <div class="summary-card">
+            <h3>Total Candidates</h3>
+            <p id="totalCandidates">0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Total Companies</h3>
+            <p id="totalCompanies">0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Active Jobs</h3>
+            <p id="activeJobs">0</p>
+        </div>
+
+        <div class="summary-card">
+            <h3>Placed Students</h3>
+            <p id="placedStudents">0</p>
+        </div>
+
+    </div>
+
+    <!-- Placement Report -->
+    <div class="table-container">
+
+        <h2>Placement Report</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Placement ID</th>
+                    <th>Candidate</th>
+                    <th>Company</th>
+                    <th>Job Title</th>
+                    <th>Package (LPA)</th>
+                    <th>Joining Date</th>
+                    <th>Joining Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="reportTableBody">
+                <tr>
+                    <td colspan="7">Loading report...</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <!-- Company-wise Report -->
+    <div class="table-container">
+
+        <h2>Company-wise Placement Report</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Company</th>
+                    <th>Total Placements</th>
+                    <th>Average Package (LPA)</th>
+                </tr>
+            </thead>
+
+            <tbody id="companyReportBody">
+                <tr>
+                    <td colspan="3">Loading report...</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <button type="button" onclick="window.print()">
+        Print Report
+    </button>
+
+</div>
+
+<script src="reports.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Management | RPMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>RPMS</h2>
+        <p>Recruitment & Placement System</p>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="candidates.html">Candidates</a>
+            <a href="companies.html" class="active">Companies</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="applications.html">Applications</a>
+            <a href="interviews.html">Interviews</a>
+             <a href="offers.html">Offers</a>
+            <a href="#">Placements</a>
+            <a href="reports.html">Reports</a>
+        </nav>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Company Management</h1>
+                <p>Manage company information and HR details</p>
+            </div>
+
+            <span>Admin Panel</span>
+        </header>
+
+
+        <!-- ADD COMPANY FORM -->
+        <section class="content-card">
+
+            <h2 id="formTitle">Add New Company</h2>
+
+            <form id="companyForm">
+
+                <input type="hidden" id="company_id">
+
+                <div>
+                    <label>Company Name *</label>
+                    <input type="text" id="company_name"
+                           placeholder="Enter company name" required>
+                </div>
+
+                <div>
+                    <label>Industry</label>
+                    <input type="text" id="industry"
+                           placeholder="Enter industry">
+                </div>
+
+                <div>
+                    <label>Website</label>
+                    <input type="url" id="website"
+                           placeholder="https://example.com">
+                </div>
+
+                <div>
+                    <label>Location</label>
+                    <input type="text" id="location"
+                           placeholder="Enter location">
+                </div>
+
+                <div>
+                    <label>Company Type</label>
+                    <select id="company_type">
+                        <option value="">Select Type</option>
+                        <option value="MNC">MNC</option>
+                        <option value="Startup">Startup</option>
+                        <option value="Private">Private</option>
+                        <option value="Government">Government</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>HR Name</label>
+                    <input type="text" id="hr_name"
+                           placeholder="Enter HR name">
+                </div>
+
+                <div>
+                    <label>HR Email</label>
+                    <input type="email" id="hr_email"
+                           placeholder="Enter HR email">
+                </div>
+
+                <div>
+                    <label>HR Mobile</label>
+                    <input type="text" id="hr_mobile"
+                           placeholder="Enter HR mobile">
+                </div>
+
+                <button type="submit" class="company-submit-btn"
+                        id="submitBtn">
+                    Add Company
+                </button>
+
+                <button type="button" class="company-reset-btn"
+                        id="resetBtn">
+                    Clear Form
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- COMPANY LIST -->
+        <section class="content-card" style="margin-top: 25px;">
+
+            <div class="company-toolbar">
+                <h2>All Companies</h2>
+
+                <input type="text" id="searchInput"
+                       placeholder="Search companies...">
+            </div>
+
+            <p id="apiStatus">Loading companies...</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Company Code</th>
+                        <th>Company Name</th>
+                        <th>Industry</th>
+                        <th>Location</th>
+                        <th>HR Name</th>
+                        <th>HR Email</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="companyTableBody">
+                    <tr>
+                        <td colspan="9">Loading companies...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="companies.js"></script>
+
+</body>
+</html>

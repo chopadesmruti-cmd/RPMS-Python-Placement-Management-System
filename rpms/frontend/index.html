@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruitment & Placement Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>RPMS</h2>
+        <p>Placement Portal</p>
+
+         
+
+<nav>
+    <a href="index.html" class="active">Dashboard</a>
+    <a href="candidates.html">Candidates</a>
+    <a href="companies.html">Companies</a>
+    <a href="jobs.html">Jobs</a>
+    <a href="#">Applications</a>
+    <a href="#">Interviews</a>
+    <a href="offers.html">Offers</a>
+    <a href="#">Placements</a>
+    <a href="#">Reports</a>
+</nav>
+
+
+
+    </div>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to Recruitment & Placement Management System</p>
+            </div>
+            <span>Admin</span>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Candidates</h3>
+                <p id="candidateCount">Loading...</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Companies</h3>
+                <p id="companyCount">--</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Jobs</h3>
+                <p id="jobCount">--</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Placed Students</h3>
+                <p id="placedCount">--</p>
+            </div>
+        </section>
+
+        <section class="content-card">
+            <h2>Candidate Details</h2>
+
+            <p id="apiStatus">Connecting to backend...</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Technology</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="candidateTable">
+                    <tr>
+                        <td colspan="5">Loading candidates...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

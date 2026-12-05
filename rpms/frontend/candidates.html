@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidate Management | RPMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="applications-page">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>RPMS</h2>
+        <p>Placement Portal</p>
+
+        <a href="index.html">Dashboard</a>
+        <a href="candidates.html" class="active">Candidates</a>
+        <a href="companies.html">Companies</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="applications.html">Applications</a>
+        <a href="interviews.html">Interviews</a>
+        <a href="offers.html">Offers</a>
+        <a href="placements.html">Placements</a>
+        <a href="reports.html">Reports</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <h1>Candidate Management</h1>
+        <p>Add, view, edit and delete candidate records.</p>
+
+        <!-- TOOLBAR -->
+        <div class="candidate-toolbar">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search by name, email, mobile or technology"
+            >
+
+            <button type="button" id="refreshBtn" class="secondary">
+                Refresh
+            </button>
+
+            <button type="button" id="addCandidateBtn" class="add-btn">
+                + Add Candidate
+            </button>
+
+        </div>
+
+        <!-- ADD / EDIT CANDIDATE FORM -->
+        <section id="candidateFormSection" class="form-container">
+
+            <h2 id="formTitle">Add New Candidate</h2>
+
+            <form id="candidateForm">
+
+                <div>
+                    <label for="full_name">Full Name</label>
+                    <input type="text" id="full_name" required>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div>
+                    <label for="mobile">Mobile</label>
+                    <input
+                        type="tel"
+                        id="mobile"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="qualification">Qualification</label>
+                    <input type="text" id="qualification" required>
+                </div>
+
+                <div>
+                    <label for="passing_year">Passing Year</label>
+                    <input
+                        type="number"
+                        id="passing_year"
+                        min="1900"
+                        max="2100"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="percentage">Percentage</label>
+                    <input
+                        type="number"
+                        id="percentage"
+                        min="0"
+                        max="100"
+                        step="0.01"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="backlog_count">Backlog Count</label>
+                    <input
+                        type="number"
+                        id="backlog_count"
+                        min="0"
+                        step="1"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="primary_technology">Primary Technology</label>
+                    <input
+                        type="text"
+                        id="primary_technology"
+                        required
+                    >
+                </div>
+
+                <div id="formMessage" class="full-width"></div>
+
+                <div class="full-width">
+                    <button type="submit" id="saveBtn" class="primary">
+                        Save Candidate
+                    </button>
+
+                    <button
+                        type="button"
+                        id="cancelCandidateBtn"
+                        class="secondary"
+                    >
+                        Cancel
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- CANDIDATE TABLE -->
+        <div class="table-container">
+
+            <h2>Candidate List</h2>
+
+            <p class="count" id="candidateCount">
+                Loading candidates...
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Candidate Code</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Mobile</th>
+                        <th>Qualification</th>
+                        <th>Technology</th>
+                        <th>Profile Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="candidateTableBody">
+                    <tr>
+                        <td colspan="9">Loading candidates...</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="candidates.js"></script>
+
+</body>
+</html>

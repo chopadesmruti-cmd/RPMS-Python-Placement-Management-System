@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applications | RPMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="applications-page">
+
+<div class="sidebar">
+    <h2>RPMS</h2>
+    <p>Placement Portal</p>
+
+    <a href="index.html">Dashboard</a>
+    <a href="candidates.html">Candidates</a>
+    <a href="companies.html">Companies</a>
+    <a href="jobs.html">Jobs</a>
+    <a href="applications.html" class="active">Applications</a>
+    <a href="interviews.html">Interviews</a>
+    <a href="offers.html">Offers</a>
+    <a href="placements.html">Placements</a>
+    <a href="reports.html">Reports</a>
+</div>
+
+
+
+
+
+    <div class="main-content">
+        <h1>Applications Management</h1>
+        <p>View all submitted job applications.</p>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Application Code</th>
+                        <th>Candidate</th>
+                        <th>Company</th>
+                        <th>Job Title</th>
+                        <th>Eligibility</th>
+                        <th>Status</th>
+                        <th>Applied At</th>
+                    </tr>
+                </thead>
+                <tbody id="applicationsTableBody">
+                    <tr>
+                        <td colspan="8">Loading applications...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="applications.js"></script>
+</body>
+</html>
