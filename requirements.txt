@@ -1,4 +1,4 @@
-mysql-connector-python>=9.0
-mysql-connector-python>=9.0
 Flask
 flask-cors
+mysql-connector-python>=9.0
+gunicorn
