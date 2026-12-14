@@ -1,4 +1,6 @@
 
+from uuid import uuid4
+
 from rpms.exception.exceptions import CandidateNotFoundError
 
 from rpms.util.validation import (
@@ -48,6 +50,10 @@ class CandidateService:
 
         if self.candidate_dao.find_by_mobile(candidate.mobile):
             raise ValueError("Duplicate mobile")
+
+        # Automatically generate Candidate Code
+        if not candidate.candidate_code:
+            candidate.candidate_code = "CAN" + uuid4().hex[:8].upper()
 
         return self.candidate_dao.save(candidate)
 

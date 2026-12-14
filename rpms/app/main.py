@@ -15,8 +15,8 @@ def print_menu():
     print("\n==================================")
     print("RECRUITMENT & PLACEMENT SYSTEM")
     print("==================================")
-    print("1. View Candidates")
-    print("2. Add Candidate")
+    print("1. Show All Candidates")
+    print("2. Register a Candidate")
     print("3. View Open Jobs")
     print("4. Apply for Job")
     print("5. Candidate Technology Report")
@@ -52,7 +52,7 @@ def main():
 
             elif choice == 2:
                 candidate = Candidate(
-                    candidate_code=input("Candidate Code: "),
+                   
                     full_name=input("Full Name: "),
                     email=input("Email: "),
                     mobile=input("Mobile: "),

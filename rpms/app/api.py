@@ -396,10 +396,7 @@ def add_candidate():
     try:
         data = candidate_from_request(request.get_json(silent=True))
 
-        candidate = Candidate(
-            candidate_code="CAN" + uuid4().hex[:8].upper(),
-            **data
-        )
+        candidate = Candidate(**data)
 
         candidate_id = candidate_service.add_candidate(candidate)
 
