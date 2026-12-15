@@ -24,6 +24,9 @@ class JobDAO:
                 )
             """
 
+            # Default admin user ID (1) is assigned as the job creator.
+            created_by = 1
+
             values = (
                 job.job_code,
                 job.company_id,
@@ -42,7 +45,7 @@ class JobDAO:
                 job.posted_date,
                 job.application_deadline,
                 job.status,
-                1
+                created_by
             )
 
             cur.execute(query, values)
