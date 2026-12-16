@@ -845,10 +845,6 @@ def get_interview(interview_id):
 # OFFER MANAGEMENT
 # =====================================================
 
-# =====================================================
-# OFFER MANAGEMENT
-# =====================================================
-
 # CREATE OFFER
 @app.route("/api/offers", methods=["POST"])
 def create_offer():
